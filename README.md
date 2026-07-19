@@ -1,22 +1,11 @@
 # Komoot Filtered Activity Cleaner
 
 A compact userscript that previews and deletes only the activities currently
-filtered in the Komoot web interface.
+filtered in the Komoot web interface. Created out of a need, as I accidently activated
+activity-imports from my apple watch and everything, from walking to simply 10-20s activities overshadowed my tours.
 
 It uses the Komoot session already open in your browser. It does not ask for
 your password and does not use a private login API.
-
-## Repository structure
-
-```text
-.
-├── .github/workflows/validate.yml
-├── .gitignore
-├── LICENSE
-├── README.md
-├── komoot-cleanup.user.js
-└── package.json
-```
 
 ## Features
 
@@ -37,27 +26,15 @@ are entirely in English.
 
 ## Installation
 
-### Tampermonkey
-
-1. Install Tampermonkey in Chrome, Edge, or Firefox.
-2. Open the Tampermonkey dashboard.
-3. Create a new userscript.
-4. Replace the default content with `komoot-cleanup.user.js`.
-5. Save the script.
-6. Open your completed activities page in Komoot.
-7. Apply the filters you want.
-8. Click **Komoot Cleanup** in the bottom-right corner.
-
-### Browser console
-
-You can also paste the complete contents of `komoot-cleanup.user.js` into the
-developer console on the Komoot activities page. The metadata block at the top
-contains only comments.
+Paste the complete contents of `komoot-cleanup.user.js` into the 
+developer console (On most browsers, you can get there by pressing **'Ctrl+Shift+I'**
+on windows, and **'Command + Option + I'** on mac) on the Komoot activities page in your browser.
+Please ignore the error-messages you will see if you open the console, those are from komoot.
 
 ## Recommended workflow
 
-1. Apply your filters in Komoot.
-2. Click **Load all results** if Komoot uses lazy loading.
+1. Apply your filters in Komoot, so you can only see the activities you want to delete.
+2. Click **Load all results**.
 3. Click **Capture selection**.
 4. Confirm that only the intended cards are highlighted.
 5. Click **Test one**.
@@ -75,6 +52,8 @@ Komoot may change its web interface without notice. Always run **Test one**
 before a larger deletion, especially after a Komoot update.
 
 This is an unofficial project and is not affiliated with Komoot.
+
+If you encounter any problems, feel free to create a new issue in the **GitHub 'issues'-tab**.
 
 ## Development
 

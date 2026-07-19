@@ -1,14 +1,3 @@
-// ==UserScript==
-// @name         Komoot Filtered Activity Cleaner
-// @namespace    https://github.com/
-// @version      1.1.0
-// @description  Preview and delete only the activities currently filtered in the signed-in Komoot web interface.
-// @match        https://www.komoot.com/*/user/*/activities*
-// @match        https://www.komoot.de/*/user/*/activities*
-// @grant        none
-// @run-at       document-idle
-// ==/UserScript==
-
 (() => {
   "use strict";
 
