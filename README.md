@@ -1,0 +1,1 @@
+# Komoot-Activities-Batch-Cleaner
