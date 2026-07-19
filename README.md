@@ -34,6 +34,7 @@ Please ignore the error-messages you will see if you open the console, those are
 ## Recommended workflow
 
 1. Apply your filters in Komoot, so you can only see the activities you want to delete.
+2. Press the **'Komoot Cleanup'** button that should have appeared by now in the bottom right corner of the page.
 2. Click **Load all results**.
 3. Click **Capture selection**.
 4. Confirm that only the intended cards are highlighted.
